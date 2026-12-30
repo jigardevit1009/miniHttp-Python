@@ -7,7 +7,7 @@ It has two parts:
 
 ## Setup
 ```bat
-cd expense-management-poc
+cd your-folder
 python -m venv .venv
 .venv\Scripts\activate.bat        &:: cmd   (PowerShell: .\.venv\Scripts\Activate.ps1)
 python -m pip install -r requirements.txt
