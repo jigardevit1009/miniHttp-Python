@@ -28,7 +28,7 @@ class Settings:
         load_env()
         self.db_host = os.environ.get("DB_HOST", "localhost")
         self.db_port = int(os.environ.get("DB_PORT", "5432"))
-        self.db_name = os.environ.get("DB_NAME", "expense_db")
+        self.db_name = os.environ.get("DB_NAME", "python_poc")
         self.db_user = os.environ.get("DB_USER", "postgres")
         self.db_password = os.environ.get("DB_PASSWORD", "*****")
         self.host = os.environ.get("HOST", "127.0.0.1")

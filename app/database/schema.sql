@@ -1,6 +1,4 @@
--- Python (POC): database schema (PostgreSQL)
--- Re-runnable: it DROPS all tables first, so it also resets the demo.
--- Never run it against data you want to keep.
+
 
 DROP TABLE IF EXISTS incomes, expenses, categories, users CASCADE;
 DROP FUNCTION IF EXISTS set_updated_at() CASCADE;
@@ -55,8 +53,3 @@ BEGIN
     RETURN NEW;
 END;
 $$ LANGUAGE plpgsql;
-
-CREATE TRIGGER trg_users_updated_at      BEFORE UPDATE ON users      FOR EACH ROW EXECUTE FUNCTION set_updated_at();
-CREATE TRIGGER trg_categories_updated_at BEFORE UPDATE ON categories FOR EACH ROW EXECUTE FUNCTION set_updated_at();
-CREATE TRIGGER trg_expenses_updated_at   BEFORE UPDATE ON expenses   FOR EACH ROW EXECUTE FUNCTION set_updated_at();
-CREATE TRIGGER trg_incomes_updated_at    BEFORE UPDATE ON incomes    FOR EACH ROW EXECUTE FUNCTION set_updated_at();

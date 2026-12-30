@@ -1,15 +1,15 @@
--- Demo data. Run right after schema.sql (fresh tables, so ids start at 1).
+
 
 INSERT INTO users (name, email) VALUES
     ('Ravi Shah',  'ravi@example.com'),     -- id 1
     ('Asha Mehta', 'asha@example.com');     -- id 2
 
 INSERT INTO categories (user_id, name, description) VALUES
-    (1, 'Food',      'Groceries and eating out'),   -- id 1
+    (1, 'Food',      'Groceries and eating out'),   
     (1, 'Rent',      'House rent'),                  -- id 2
     (1, 'Transport', 'Fuel, metro, cabs'),           -- id 3
     (1, 'Shopping',  'Clothes and gifts'),           -- id 4
-    (2, 'Food',      'Groceries'),                   -- id 5 (same name, different user: allowed)
+    (2, 'Food',      'Groceries'),                   -- id 5 
     (2, 'Bills',     'Electricity and internet');    -- id 6
 
 INSERT INTO expenses (user_id, category_id, amount, description, expense_date) VALUES
